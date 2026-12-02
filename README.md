@@ -2,9 +2,6 @@
 
 A calm, 100% offline Android app built for autistic people—made for non-verbal communication, sensory overload, and emergencies. No accounts, no tracking, no internet needed.
 
-## Download
-* **[Download Anchor.apk (Latest Release)](https://github.com)**
-
 *(Download `Anchor.apk` on your Android phone, tap the file to install, and allow installation from your browser/file manager if asked.)*
 
 What's Inside
