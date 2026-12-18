@@ -11,3 +11,4 @@ ICE: Password-free emergency instructions, one-tap emergency calls, offline GPS 
 Calm: Instant Calm button.
 Private & Accessible: Everything stays on your phone with JSON backup/restore, **OpenDyslexic** font support, and **Reduce Motion** mode.
 
+A NOTE - This app may not download onto older os and phones  and you can try it out on your phone if you want
