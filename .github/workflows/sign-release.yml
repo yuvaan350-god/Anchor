@@ -11,7 +11,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: gh release download v1.0.0 -p "*.apk" -O input.apk
+      - run: gh release download v1.0.0 -R ${{ github.repository }} -p "*.apk" -O input.apk
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: keytool -genkeypair -v -keystore release.keystore -alias release -keyalg RSA -keysize 2048 -validity 10000 -storepass ChangeMe123! -keypass ChangeMe123! -dname "CN=Anchor, OU=App, O=GitHub, L=Delhi, ST=Delhi, C=IN"
