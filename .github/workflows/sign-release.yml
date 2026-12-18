@@ -20,11 +20,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Download APK
-        run: curl -L "${{ inputs.apk_url }}" -o input.apk
+        run: curl -L -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" "${{ inputs.apk_url }}" -o input.apk
 
       - name: Generate Keystore
         run: |
@@ -38,7 +35,7 @@ jobs:
 
       - name: Align and Sign APK (v1 + v2 + v3)
         run: |
-          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
+          BUILD_TOOLS=$(ls -d /usr/local/lib/android/sdk/build-tools/* | sort -V | tail -n 1)
           "$BUILD_TOOLS/zipalign" -p -f 4 input.apk aligned.apk
           "$BUILD_TOOLS/apksigner" sign \
             --ks release.keystore \
